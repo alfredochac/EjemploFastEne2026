@@ -8,6 +8,11 @@
 * @note:  the I/O GPIO pads are 0-19,21-23,25-27,32-39,
 * while the output GPIOs are 0-19,21-23,25-27,32-33.
 * GPIO pads 34-39 are input only.
+*
+*
+*   ESTE ES UNA PRUEBA DE GIT
+* test: 1a PRUEBA DE REPO REMOTO
+* 
 *********************************************************************/
 #include "sdkconfig.h"
 #include <stdio.h>
