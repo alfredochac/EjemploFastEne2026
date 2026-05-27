@@ -14,7 +14,8 @@
 * test: 1a PRUEBA DE REPO REMOTO
 * 
 *
-*	test: se creo la branch prueba clase
+*	ESTA ES UNA PRUEBA PARA LA CLASE
+*   DE SOFTWARE EMBEBBIDO ENE2026
 *
 *********************************************************************/
 #include "sdkconfig.h"
