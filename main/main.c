@@ -14,7 +14,7 @@
 * test: 1a PRUEBA DE REPO REMOTO
 * 
 *
-*	test: se creo la branch prueba
+*	test: se creo la branch prueba clase
 *
 *********************************************************************/
 #include "sdkconfig.h"
